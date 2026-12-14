@@ -1,0 +1,128 @@
+.section {
+  padding: var(--s32) 0;
+  background: var(--off-white);
+  overflow: hidden;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: var(--s8);
+  margin-top: var(--s12);
+  align-items: stretch;
+}
+
+.hero3d {
+  position: relative;
+  background: var(--deep-blue);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  min-height: 520px;
+  display: grid;
+  place-items: center;
+}
+.bgStar {
+  position: absolute;
+  width: 70%;
+  right: -16%;
+  bottom: -18%;
+}
+.bgStar svg { width: 100%; height: 100%; }
+.img3d {
+  position: relative;
+  width: 100%;
+}
+.img3d img,
+.img3d video {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: normal;
+}
+.tag3d {
+  position: absolute;
+  left: 20px;
+  bottom: 18px;
+  color: var(--light-blue);
+  text-transform: none;
+  letter-spacing: 0.04em;
+}
+
+.side {
+  display: grid;
+  gap: var(--s8);
+}
+
+.card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-window);
+  padding: var(--s6);
+}
+.card > :global(.label) { color: var(--slate); font-size: 11px; }
+
+.live {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: var(--s6);
+  align-items: center;
+  margin-top: var(--s4);
+}
+.liveCronny { width: 150px; }
+.moods { display: flex; flex-wrap: wrap; gap: 8px; align-content: center; }
+.moods button,
+.chips button {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: var(--r-pill);
+  border: 1.5px solid var(--line);
+  transition: 0.2s;
+}
+.moods button:hover,
+.chips button:hover { border-color: var(--cron-blue); color: var(--cron-blue); }
+.chipOn {
+  background: var(--cron-blue) !important;
+  border-color: var(--cron-blue) !important;
+  color: var(--paper) !important;
+}
+.tip { width: 100%; font-size: 14px; color: var(--slate); margin-top: 6px; }
+
+.flip {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: var(--s6);
+  align-items: center;
+  margin-top: var(--s4);
+}
+.stage {
+  position: relative;
+  width: 150px;
+  aspect-ratio: 500 / 573;
+  cursor: pointer;
+}
+.frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.frameNo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -22px;
+  text-align: center;
+  font-size: 10px;
+  color: var(--slate);
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 960px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero3d { min-height: 0; }
+}
+@media (max-width: 460px) {
+  .live, .flip { grid-template-columns: 1fr; justify-items: center; }
+}

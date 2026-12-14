@@ -1,0 +1,34 @@
+.cronny {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 700 / 862;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cronny > span {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.body,
+.face {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  pointer-events: none;
+}
+
+.idle {
+  animation: bob 3.6s ease-in-out infinite;
+  transform-origin: 50% 100%;
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) scale(1, 1); }
+  50% { transform: translateY(-6px) scale(0.985, 1.015); }
+}

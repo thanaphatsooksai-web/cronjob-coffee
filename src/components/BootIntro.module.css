@@ -1,0 +1,38 @@
+.boot {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--paper);
+  display: grid;
+  place-items: center;
+  clip-path: inset(0 0 0 0);
+}
+
+.term {
+  font-family: var(--ff-mono);
+  font-size: clamp(15px, 2vw, 20px);
+  line-height: 2;
+  min-width: min(520px, 86vw);
+}
+
+.info { color: var(--comment); }
+.ok mark {
+  background: var(--light-blue);
+  color: var(--ink);
+  padding: 1px 6px;
+  border-radius: 3px;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  background: var(--paper);
+  vertical-align: middle;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}

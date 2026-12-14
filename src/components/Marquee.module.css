@@ -1,0 +1,44 @@
+.marquee {
+  position: relative;
+  z-index: 2;
+  background: var(--ink);
+  color: var(--paper);
+  overflow: hidden;
+  border-block: 2px solid var(--ink);
+  transform: rotate(-1.2deg) scale(1.02);
+  margin-top: -18px;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 46s linear infinite;
+}
+.marquee:hover .track { animation-play-state: paused; }
+
+.group { display: flex; }
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0 16px 28px;
+  font-weight: 800;
+  font-size: 18px;
+  white-space: nowrap;
+}
+.item b {
+  color: var(--light-blue);
+  font-size: 16px;
+  letter-spacing: 0.12em;
+}
+
+.star {
+  width: 18px;
+  height: 18px;
+  color: var(--cron-blue);
+  animation: spin 6s linear infinite;
+}
+
+@keyframes scroll { to { transform: translateX(-50%); } }
+@keyframes spin { to { transform: rotate(360deg); } }
