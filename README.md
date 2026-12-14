@@ -15,6 +15,7 @@ No UI kit. Every component is styled from the CI tokens in `src/app/globals.css`
 npm install
 npm run dev      # http://localhost:3000
 npm run build    # static production build
+npm run media -- all --dry-run   # Higgsfield video clips (see docs/HIGGSFIELD.md)
 ```
 
 ## What's on the page
@@ -46,7 +47,8 @@ public/
   brand/          wordmark, app icons
   cronny/         body (eyeless, for the live eyes), animation strip frames, delivering pose
   photos/         product photography from the CI
-docs/HIGGSFIELD.md  prompts + how to drop in generated motion clips
+scripts/higgsfield/  Higgsfield API script + input frames
+docs/HIGGSFIELD.md  how to generate the motion clips
 ```
 
 ## Before launch (TODO)
@@ -55,7 +57,7 @@ docs/HIGGSFIELD.md  prompts + how to drop in generated motion clips
 - [ ] Confirm the menu items marked `draft: true` → `src/data/menu.ts`
 - [ ] FC Mee Sakul licence for Thai type (currently Noto Sans Thai Looped as stand-in)
 - [ ] Fixedsys Excelsior licence check (currently VT323 as the web fallback, per CI)
-- [ ] Optional Higgsfield motion clips → see `docs/HIGGSFIELD.md`
+- [ ] Higgsfield motion clips: add an API key to `.env.local`, then `npm run media -- all` (see `docs/HIGGSFIELD.md`)
 - [ ] `site.url` once the domain is set (used for OpenGraph)
 
 ## Brand rules baked in

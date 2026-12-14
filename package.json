@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "media": "node scripts/higgsfield/generate.mjs"
   },
   "dependencies": {
     "motion": "^15.0.2",

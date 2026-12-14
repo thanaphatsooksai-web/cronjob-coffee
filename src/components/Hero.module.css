@@ -110,6 +110,15 @@
 }
 .cup img,
 .cup video { width: 100%; height: 100%; object-fit: contain; }
+/* generated clips are opaque: feather the edges into the hero blue */
+.cup video {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+  mask-composite: intersect;
+}
 
 .pillFloat {
   position: absolute;
