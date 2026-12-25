@@ -8,7 +8,7 @@ export const site = {
   slogan: 'The first cron you need is "coffee".',
   description:
     "A programmer's home-brew side project that grew into a real coffee business. Brewed on schedule, delivered through LINE MAN.",
-  url: "https://cronjob-coffee.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://cronjob-coffee.vercel.app",
 
   /** The founding ritual — every Saturday at 09:00. */
   ritual: "0 9 * * 6",
